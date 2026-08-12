@@ -9,7 +9,7 @@ patch=1,EE,20A0FCF0,extended,3F400000
 
 [Remove Blackbars]
 author=PeterDelta
-description=Removes black bars in cutscenes
+description=Elimina las barras negras en las escenas.
 patch=1,EE,00B0B198,extended,00000000
 patch=1,EE,00B0B1D8,extended,00000000
 

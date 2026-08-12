@@ -1,6 +1,6 @@
 gametitle=Monster House (PAL-M) SLES-54215 1AFD7469
 
-[50/60 FPS]
+[50 FPS]
 author=asasega
 description=Might need EE Overclock (130%).
 patch=1,EE,0015BCC4,word,2C620000

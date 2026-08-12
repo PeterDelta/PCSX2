@@ -21,3 +21,11 @@ patch=0,EE,00624170,word,01000000
 author=PeterDelta
 description=Elimina el efecto de velocidad en la carrera
 patch=0,EE,00402490,word,14A0003C
+
+[Fix Most Wanted Black Edition save detection]
+author=Silent
+description=Corrige la verificación de la bonificación de dinero en el modo carrera para un número de serie incorrecto de Most Wanted: Black Edition.
+// BASLAJ-25075 -> BASLUS-21351
+patch=0,EE,205B0268,extended,4C534142
+patch=0,EE,205B026C,extended,322D5355
+patch=0,EE,205B0270,extended,31353331

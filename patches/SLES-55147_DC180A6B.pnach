@@ -24,5 +24,5 @@ patch=1,EE,006B3974,extended,02
 
 [Disable Noise Effect]
 author=PeterDelta
-description=Disable noise filter in gameplay
+description=Disable noise filter in gameplay.
 patch=1,EE,001E44AC,word,00000000

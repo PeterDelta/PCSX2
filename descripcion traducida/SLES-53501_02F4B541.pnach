@@ -9,3 +9,7 @@ description=Renderiza el juego en proporción de 16:9.
 [50 FPS]
 author=PeterDelta
 description=Puede requerir aumentar la frecuencia del EE (130%).
+
+[Disable Blur/Bloom]
+author=Gabominated
+description=Elimina el efecto blur/bloom.

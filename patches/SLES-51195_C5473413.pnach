@@ -3,7 +3,7 @@ gametitle=Harry Potter y la Cámara Secreta (PAL-S) SLES-51195 C5473413
 [Widescreen 16:9]
 gsaspectratio=16:9
 author=Arapapa
-description=Widescreen Hack
+description=Renders the game in 16:9 aspect ratio.
 //Zoom
 patch=1,EE,004ca798,word,3c013f24 //3c013f49
 patch=1,EE,004ca79c,word,34210000 //34210fda
@@ -23,12 +23,12 @@ patch=1,EE,004e8eb4,word,34218e2a //3421aaab
 //patch=1,EE,205E9F30,extended,3F95C28F
 // Commented out as it broke loading screen font and other stuff.
 
-[50/60 FPS]
+[50 FPS]
 author=asasega
 description=Might need EE Overclock (130%).
 patch=1,EE,00544168,word,00000001
 
 [NTSC Mode]
 author=PeterDelta
-description=Modo NTSC al iniciar.
+description=NTSC mode at startup.
 patch=0,EE,001BDAD4,word,241001C0

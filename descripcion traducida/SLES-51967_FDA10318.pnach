@@ -36,6 +36,33 @@ description=Elimina el efecto blur/bloom del posprocesamiento
 patch=1,EE,204D9D10,word,00000000
 patch=1,EE,004FF998,word,01000100 //bloom
 
+[SilentPatch]
+author=Silent
+description=Corrige las condiciones de desbloqueo de la revista de pistas de derrape, las puntuaciones más altas de las pistas de derrape y más.
+// Se solucionó el problema de que la revista de puntuación de drift tomaba la mejor puntuación de vuelta y la dividía entre vueltas.
+// También se solucionó que la puntuación más alta en el menú mostrara puntos de estilo en lugar de la puntuación completa.
+patch=0,EE,2014A738,extended,46000840 // add.s f01,f01,f00
+patch=0,EE,201DB1D4,extended,00000000
+patch=0,EE,201DB1D8,extended,00000000
+patch=0,EE,201DB1E4,extended,E62000C4 // swc1 f00,0xC4(s1)
+
+patch=0,EE,201D78A4,extended,0C0F7F7C // jal 0x003DFDF0
+patch=0,EE,201D78A8,extended,C60C00C4 // lwc1 f12,0xC4(s0)
+
+patch=0,EE,203DFDF0,extended,46006324 // cvt.w.s f12,f12
+patch=0,EE,203DFDF4,extended,0809796C // j 0x0025E5B0
+patch=0,EE,203DFDF8,extended,44056000 // mfc1 a1,f12
+
+patch=0,EE,101D7584,extended,C4
+patch=0,EE,101D75D0,extended,C4
+patch=0,EE,101D743C,extended,C4
+patch=0,EE,201D75E0,extended,00000000 // No redondea la puntuación
+
+// Se corrigió un desbordamiento de búfer en DriverInfo::DriverInfo porque OpponentDesc tiene 8 bytes para el nombre del controlador.
+// y 'SAMANTHA' lo desborda. Las versiones posteriores de PC y PS2 ampliaron este búfer a 12 bytes, pero no podemos permitirnos este lujo.
+patch=0,EE,201482B4,extended,A0A00744 // sb zero,0x744(a1)
+patch=0,EE,201E32F4,extended,0C0520AD // jal 0x001482B4
+
 [Trigger control mappings]
 author=Silent
 description=Mejora el alcance de los gatillos en la configuración Tipo 3, agrega la configuración Tipo 6, lo que refleja las conexiones de Xbox. La pantalla de configuración del control para volantes deja de funcionar con este parche, ¡pero las conexiones aún funcionan!
@@ -140,30 +167,3 @@ patch=0,EE,204CBA80,extended,B2D0DA8B
 patch=0,EE,204CBA84,extended,B2D0DA8B
 patch=0,EE,204CBA88,extended,B2D0DA8B
 patch=0,EE,204CBA8C,extended,B2D0DA8B
-
-[SilentPatch]
-author=Silent
-description=Corrige las condiciones de desbloqueo de la revista de pistas de derrape, las puntuaciones más altas de las pistas de derrape y más.
-// Se solucionó el problema de que la revista de puntuación de drift tomaba la mejor puntuación de vuelta y la dividía entre vueltas.
-// También se solucionó que la puntuación más alta en el menú mostrara puntos de estilo en lugar de la puntuación completa.
-patch=0,EE,2014A738,extended,46000840 // add.s f01,f01,f00
-patch=0,EE,201DB1D4,extended,00000000
-patch=0,EE,201DB1D8,extended,00000000
-patch=0,EE,201DB1E4,extended,E62000C4 // swc1 f00,0xC4(s1)
-
-patch=0,EE,201D78A4,extended,0C0F7F7C // jal 0x003DFDF0
-patch=0,EE,201D78A8,extended,C60C00C4 // lwc1 f12,0xC4(s0)
-
-patch=0,EE,203DFDF0,extended,46006324 // cvt.w.s f12,f12
-patch=0,EE,203DFDF4,extended,0809796C // j 0x0025E5B0
-patch=0,EE,203DFDF8,extended,44056000 // mfc1 a1,f12
-
-patch=0,EE,101D7584,extended,C4
-patch=0,EE,101D75D0,extended,C4
-patch=0,EE,101D743C,extended,C4
-patch=0,EE,201D75E0,extended,00000000 // No redondea la puntuación
-
-// Se corrigió un desbordamiento de búfer en DriverInfo::DriverInfo porque OpponentDesc tiene 8 bytes para el nombre del controlador.
-// y 'SAMANTHA' lo desborda. Las versiones posteriores de PC y PS2 ampliaron este búfer a 12 bytes, pero no podemos permitirnos este lujo.
-patch=0,EE,201482B4,extended,A0A00744 // sb zero,0x744(a1)
-patch=0,EE,201E32F4,extended,0C0520AD // jal 0x001482B4

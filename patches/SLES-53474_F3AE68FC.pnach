@@ -9,6 +9,12 @@ patch=1,EE,00218F50,word,3C023F10 //3C023F40 Y-FOV
 //Hang fix by Prafull (Only needed for pcsx2, is not needed for the PS2)
 //patch=1,EE,001110E0,word,00000000 //40036000
 
+[Remove Blackbars]
+author=PeterDelta
+description=Removes black bars in cutscenes.
+patch=1,EE,0059657C,word,00000000
+patch=1,EE,00596580,word,00000000
+
 [NTSC Mode]
 author=PeterDelta
 description=NTSC mode at start.

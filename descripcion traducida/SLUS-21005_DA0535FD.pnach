@@ -30,7 +30,7 @@ patch=1,EE,0014ab70,word,24050000
 author=PeterDelta
 description=Puede requerir aumentar la frecuencia del EE (130%).
 patch=1,EE,00356F4C,extended,00000000
-patch=1,EE,E0010005,extended,0033E784
+patch=1,EE,E0010005,extended,0033E784 //by PeterDelta
 patch=1,EE,00356F4C,extended,00000001
 patch=1,EE,20379178,extended,3F800000
 patch=1,EE,2037CE98,extended,3F800000
@@ -42,5 +42,5 @@ patch=1,EE,00521140,extended,00
 
 [Subtitles off]
 author=ElHecht
-description=Deshabilita los subtitulos durante las escenas
-patch=1,EE,002274cc,word,11E00019
+description=Deshabilita los subtitulos durante las escenas.
+patch=1,EE,002274CC,word,11E00019

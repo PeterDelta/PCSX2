@@ -19,5 +19,5 @@ patch=1,EE,00602D1C,extended,00000002
 
 [Disable Blur/Bloom]
 author=Gabominated
-description=Disable the post-processing blur/bloom effect.
+description=Elimina el efecto blur/bloom.
 patch=1,EE,0060E4A0,word,00000000

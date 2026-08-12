@@ -23,3 +23,12 @@ patch=1,EE,2051C024,extended,00000001
 patch=1,EE,204E2CC0,extended,3C888889
 patch=1,EE,204F561C,extended,3C888889
 patch=1,EE,2051AE34,extended,3C88AB85
+
+[480p Mode]
+author=felixthecat1970
+description=SDTV 480p mode at start
+patch=0,EE,2021B764,extended,0000182D
+patch=0,EE,20437118,extended,241B0003
+patch=0,EE,20437120,extended,A07B09A4
+patch=0,EE,00228154,extended,24020001
+patch=0,EE,20228170,extended,00000000

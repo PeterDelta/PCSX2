@@ -5,6 +5,13 @@ gsaspectratio=16:9
 author=PeterDelta
 description=Renderiza el juego en proporción de 16:9.
 patch=0,EE,001F2908,extended,40
+//patch=0,EE,0017E7B0,word,3C023F40
+//patch=0,EE,001E6584,word,3C023FAB
+
+[50 FPS]
+author=PeterDelta
+description=Puede requerir aumentar la frecuencia del EE.
+patch=0,EE,00338100,word,00000000
 
 //[NTSC Mode]
 //author=PeterDelta

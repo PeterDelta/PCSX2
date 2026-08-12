@@ -15,3 +15,8 @@ patch=1,EE,202B5284,extended,24110000
 patch=1,EE,202B5288,extended,24120050
 patch=1,EE,202B5294,extended,24130001
 patch=1,EE,202D7A4C,extended,3F555550
+
+[Skip Cutscenes]
+author=Ezedequias
+description=With Any Action Button
+patch=1,EE,002D7B24,byte,01
